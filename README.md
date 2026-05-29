@@ -1,3 +1,7 @@
+<p align="right">
+  <a href="./README.md">English</a> | <a href="./README_zh.md">中文</a>
+</p>
+
 # Root Cause Debugging Skill
 
 ## Why This Skill Exists
